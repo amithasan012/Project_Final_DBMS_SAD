@@ -1,7 +1,8 @@
 # Recipe Sharing - A Firebase-Based Recipe Community App
 
 <p align="center">
-  <img src="docs/images/recipe-sharing-logo.png" alt="Recipe Sharing logo" width="260">
+  <img width="512" height="512" alt="recipe-book" src="https://github.com/user-attachments/assets/7cc9a0f0-1791-4610-8162-5c107566d776" />
+
 </p>
 
 <p align="center">
@@ -16,7 +17,7 @@ The objective of **Recipe Sharing** is to provide a simple and secure Android pl
 
 Recipe Sharing is a Kotlin Android application developed in Android Studio with Firebase Authentication and Cloud Firestore. The application focuses on a clear student-project workflow rather than complex commercial features: a user signs in, browses recipes, searches the feed, shares a recipe, and can later edit or delete their own recipe.
 
-The UI uses a high-contrast blue design with black input text and hints for visibility, white primary-button labels, and live Firestore lists. The project uses **Cloud Firestore**, not Firebase Realtime Database, and avoids paid APIs. Because Firebase Cloud Storage requires a billing-enabled project under current Firebase policy, the app compresses a selected recipe image and saves a small data URI inside the Firestore recipe document. This is suitable for a small classroom/demo project, not a high-volume production image service.
+The UI uses a high-contrast blue design with black input text and hints for visibility, white primary-button labels, and live Firestore lists. The project uses **Cloud Firestore**, not Firebase Realtime Database, and avoids paid APIs. Because Firebase Cloud Storage requires a billing-enabled project under current Firebase policy, the app compresses a selected recipe image and saves a small data URI inside the Firestore recipe document. 
 
 ## Features
 
@@ -104,19 +105,26 @@ The application follows a standard Android architecture suitable for a small Kot
 
 | Login | Create Account | Change Password |
 |---|---|---|
-| <img src="docs/images/login.png" alt="Recipe Sharing login screen" width="220"> | <img src="docs/images/register.png" alt="Recipe Sharing create account screen" width="220"> | <img src="docs/images/change_password.png" alt="Recipe Sharing change password screen" width="220"> |
+| <img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/5582d697-df4f-451c-9f11-d966aad8dc99" />
+ | <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/f5946260-261b-4c2e-a190-0acbe99e6809" />
+ | <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/e2acc141-1bdf-4b25-96b8-27e621aacfa8" />
+ |
 
 ### Recipe Discovery and Navigation
 
 | Recipe Feed and Search | Navigation Drawer |
 |---|---|
-| <img src="docs/images/feed.png" alt="Recipe Sharing recipe feed screen" width="250"> | <img src="docs/images/drawer.png" alt="Recipe Sharing navigation drawer" width="250"> |
+| <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/13d8f4ea-7fce-48de-b3f8-7a849141dcca" />
+ | <img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/defebf66-7cff-455d-a35c-5669d1788a5a" />
+ |
 
 ### Recipe Creation and Management
 
 | Add Recipe | My Recipes / Inline Edit |
 |---|---|
-| <img src="docs/images/create_recipe.png" alt="Recipe Sharing add recipe screen" width="250"> | <img src="docs/images/my_recipes.png" alt="Recipe Sharing My Recipes screen" width="250"> |
+| <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/04598081-1251-4137-ba36-ae254cba2226" />
+ | <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/fd626c88-6d2d-431f-b07c-d1cbf2f3412a" />
+ |
 
 ## Firebase Data Design
 
@@ -211,13 +219,13 @@ This is a student project. Improvements and suggestions are welcome. Before addi
 ## Contact
 
 ```text
-amithasanmr@gmail.com
+mihirima432@gmail.com
 ```
 
 ## Author
 
-**M.R. Amit Hasan**  
-**2320405**  
+**Naima Akter Mithila**  
+**2320411**  
 *Department of CSE*  
 *University of Brahmanbaria*  
 **Year:** 2026
