@@ -1,7 +1,8 @@
 # Recipe Sharing - A Firebase-Based Recipe Community App
 
 <p align="center">
-  <img width="512" height="512" alt="recipe-book" src="https://github.com/user-attachments/assets/7cc9a0f0-1791-4610-8162-5c107566d776" />
+  <img width="512" height="512" alt="recipe" src="https://github.com/user-attachments/assets/2c615483-1bc5-406a-a5bf-9c8582b1a4fb" />
+
 
 </p>
 
